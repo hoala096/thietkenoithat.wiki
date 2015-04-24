@@ -1,0 +1,2 @@
+
+ATS Lawyers is known as a professional [law firm ](http://atslegal.vn/)operating across a full range of practice areas including investment, business structure & management, mergers & acquisitions, human resources management, taxation, intellectual property, mediation, arbitration, compliance and corporate consultancy in various business industries such as banking, finance, securities
