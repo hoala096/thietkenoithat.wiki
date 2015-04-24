@@ -1,0 +1,2 @@
+
+[Máy Phát Điện](http://mayphatdiennamnguyen.com) Được thành lập từ năm 2002 và lãnh đạo bởi những người có nhiều năm kinh nghiệm trong lĩnh vực Máy Phát Điện, cùng với đội ngũ kỹ sư được tuyển dụng từ các trường có đạo tạo cơ khí uy tín trong nước, được đào tạo chuyên nghiệp, có nhiều kinh nghiệm và hiểu biết chuyên sâu
