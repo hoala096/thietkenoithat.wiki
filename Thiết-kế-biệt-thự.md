@@ -1,0 +1,1 @@
+[Thiết kế biệt thự ](http://homedesign360.vn/Thiet-ke-biet-thu-nha-pho/)phố Biên Hòa Đồng Nai Địa điểm: Khu dân cư D2D-Phường Thống Nhất - Biên Hòa - Đồng Nai.Chủ đầu tư: Gia đình chị Thảo.Diện tích: 316M2 gồm 1 tầng hầm,1 trệt và 2 lầu. Phong cách: Hiện đại, tông màu trắng sáng pha vàng nâu nhẹ.
